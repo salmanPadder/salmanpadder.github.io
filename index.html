@@ -1,12 +1,12 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101827">
-  <meta name="description" content="MSP Store creates thoughtful Android apps focused on productivity, simplicity and everyday utility.">
-  <title>MSP Store — Thoughtful apps for Android</title>
-  <style>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101827">
+<meta name="description" content="MSP Store builds thoughtful Android apps: launchers, document tools, games and everyday utilities. Browse all apps on Google Play.">
+<meta property="og:title" content="MSP Store — Thoughtful apps for Android"><meta property="og:type" content="website">
+<meta property="og:url" content="https://salmanpadder.github.io/">
+<title>MSP Store — Thoughtful apps for Android</title>
+<style>
     :root {
       color-scheme: light;
       --ink: #172033;
@@ -97,89 +97,88 @@
       .brand { font-size: 1rem; }
       .mark { width: 38px; height: 38px; }
     }
-  </style>
-</head>
-<body>
-  <header id="top">
-    <div class="wrap">
-      <nav aria-label="Main navigation">
-        <a class="brand" href="#top" aria-label="MSP Store home">
-          <span class="mark">MSP</span><span>MSP Store</span>
-        </a>
-        <div class="navlinks">
-          <a href="#apps">What we make</a>
-          <a href="#about">About</a>
-          <a href="#contact">Contact</a>
-        </div>
-      </nav>
-      <section class="hero">
-        <div class="eyebrow">Thoughtful tools for everyday life</div>
-        <h1>Make your Android work better for you.</h1>
-        <p>MSP Store creates useful Android apps with a focus on productivity, simplicity and everyday utility — helping you get things done with less friction.</p>
-        <div class="hero-actions">
-          <a class="button primary" href="#apps">Explore what we make</a>
-          <a class="button secondary" href="mailto:support.mspstore@gmail.com">Get in touch</a>
-        </div>
-      </section>
-    </div>
-  </header>
-
-  <main class="wrap">
-    <section id="apps">
-      <div class="section-head">
-        <div class="kicker">Our focus</div>
-        <h2>Small tools. Useful moments.</h2>
-        <p>We build focused apps that make common tasks simpler and help people use their devices more intentionally.</p>
-      </div>
-      <div class="grid">
-        <article class="card">
-          <div class="card-icon" aria-hidden="true">◫</div>
-          <h3>Productivity launchers</h3>
-          <p>Minimal home-screen experiences designed to reduce clutter, keep essential apps accessible and encourage more intentional phone use.</p>
-        </article>
-        <article class="card">
-          <div class="card-icon" aria-hidden="true">▤</div>
-          <h3>Document tools</h3>
-          <p>Practical utilities such as document scanning and PDF creation, helping you capture and organise information on the go.</p>
-        </article>
-        <article class="card">
-          <div class="card-icon" aria-hidden="true">◎</div>
-          <h3>Everyday utilities</h3>
-          <p>Simple tools for daily routines, including Tasbeeh counters and other focused utilities built around specific needs.</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="about" id="about">
-      <div class="about-panel" aria-label="MSP Store brand mark">
-        <div class="panel-mark">MSP<span style="color:#75e1d2">.</span></div>
-      </div>
-      <div class="about-copy">
-        <div class="kicker">About MSP Store</div>
-        <h2>Technology should feel useful, not overwhelming.</h2>
-        <p>We are an independent app publisher focused primarily on Android. Our goal is to create straightforward, dependable experiences that solve everyday problems without adding unnecessary complexity.</p>
-        <p>From productivity-focused launchers to document tools and simple daily utilities, we believe good apps should be clear, approachable and easy to use.</p>
-      </div>
-    </section>
-
-    <section class="contact" id="contact">
-      <div>
-        <div class="kicker">We're here to help</div>
-        <h2>Questions or feedback?</h2>
-        <p>For app support, suggestions or general enquiries, send us an email. We'd be glad to hear from you.</p>
-      </div>
-      <a class="button" href="mailto:support.mspstore@gmail.com">support.mspstore@gmail.com</a>
-    </section>
-  </main>
-
-  <footer>
-    <div class="wrap footer-inner">
-      <span>© <span id="year">2026</span> MSP Store. All rights reserved.</span>
-      <a href="mailto:support.mspstore@gmail.com">Contact support</a>
-    </div>
-  </footer>
-  <script>
-    document.getElementById("year").textContent = new Date().getFullYear();
-  </script>
-</body>
-</html>
+  
+    .apps-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+    .app{display:flex;gap:16px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:0 5px 22px rgba(22,35,62,.035);transition:transform .2s ease,box-shadow .2s ease}
+    .app:hover,.app:focus-within,.card:hover{transform:scale(1.045);box-shadow:var(--shadow);position:relative;z-index:2}
+    .card{transition:transform .2s ease,box-shadow .2s ease}
+    @media (prefers-reduced-motion:reduce){.app,.card{transition:none}.app:hover,.app:focus-within,.card:hover{transform:none}}
+    .app[hidden]{display:none}
+    .app img,.ph{flex:none;width:64px;height:64px;border-radius:16px;object-fit:cover}
+    .ph{display:grid;place-items:center;color:#fff;font-weight:850;background:linear-gradient(135deg,var(--teal),var(--blue))}
+    .app h3{margin:4px 0 6px}.app p{margin:0 0 10px;color:var(--muted);font-size:.93rem}
+    .tag{font-size:.7rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#148f85}
+    .gp{font-weight:700;font-size:.9rem;color:#4665db;text-decoration:none}.gp:hover{text-decoration:underline}
+    .filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+    .filters button{font:inherit;font-size:.88rem;padding:7px 15px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+    .filters button[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+    .stats{display:flex;gap:34px;margin-top:38px;flex-wrap:wrap}.stats b{display:block;font-size:1.9rem;letter-spacing:-.04em}.stats span{color:#9fb0cc;font-size:.85rem}
+    .nav-cta{padding:8px 16px;border-radius:999px;background:#fff;color:var(--navy)!important;font-weight:700}
+    :focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+    @media (max-width:760px){.apps-grid{grid-template-columns:1fr}}
+</style></head>
+<body id="top">
+<header><div class="wrap">
+<nav><a class="brand" href="#top"><span class="mark">MSP</span>MSP Store</a>
+<div class="navlinks"><a href="#apps">Apps</a><a href="#focus">What we make</a><a href="#about">About</a><a class="nav-cta" href="#contact">Contact</a></div></nav>
+<div class="hero"><div class="eyebrow">Thoughtful tools for everyday life</div>
+<h1>Make your Android work better for you.</h1>
+<p>MSP Store creates useful Android apps with a focus on productivity, simplicity and everyday utility, helping you get things done with less friction.</p>
+<div class="hero-actions"><a class="button primary" href="#apps">Browse our apps</a><a class="button secondary" href="#contact">Get in touch</a></div>
+<div class="stats"><div><b>6</b><span>Android apps</span></div><div><b>Free</b><span>to download</span></div><div><b>Independent</b><span>publisher</span></div></div>
+</div></div></header>
+<main><div class="wrap">
+<section id="apps"><div class="section-head"><div class="kicker">Our apps</div><h2>Find us on Google Play.</h2><p>Every app is built to do one thing well.</p></div>
+<div class="filters" role="group" aria-label="Filter apps"><button aria-pressed="true" data-f="All">All</button><button aria-pressed="false" data-f="Documents">Documents</button><button aria-pressed="false" data-f="Everyday">Everyday</button><button aria-pressed="false" data-f="Games">Games</button><button aria-pressed="false" data-f="Health">Health</button><button aria-pressed="false" data-f="Productivity">Productivity</button></div>
+<div class="apps-grid">
+      <article class="app" data-cat="Everyday">
+        <img src="assets/icons/counter.png" alt="MSP Tasbee Counter icon" width="64" height="64" loading="lazy">
+        <div class="app-body"><span class="tag">Everyday</span><h3>MSP Tasbee Counter</h3><p>Tasbeeh / dhikr counter with up to ten independent tap counters, custom Adhkaar labels, haptics and colour themes.</p>
+        <a class="gp" href="https://play.google.com/store/apps/details?id=com.mspstore.counter" target="_blank" rel="noopener">Get it on Google Play →</a></div>
+      </article>
+      <article class="app" data-cat="Productivity">
+        <img src="assets/icons/scroll0.png" alt="Scroll 0% by MSP icon" width="64" height="64" loading="lazy">
+        <div class="app-body"><span class="tag">Productivity</span><h3>Scroll 0% by MSP</h3><p>A minimalist black-and-white home-screen launcher that curbs mindless scrolling, with opt-in screen-time controls.</p>
+        <a class="gp" href="https://play.google.com/store/apps/details?id=com.mspstore.scroll0" target="_blank" rel="noopener">Get it on Google Play →</a></div>
+      </article>
+      <article class="app" data-cat="Documents">
+        <img src="assets/icons/scanner.png" alt="MSP Scanner icon" width="64" height="64" loading="lazy">
+        <div class="app-body"><span class="tag">Documents</span><h3>MSP Scanner</h3><p>Scan documents and turn them into PDFs on the go.</p>
+        <a class="gp" href="https://play.google.com/store/apps/details?id=com.mspstore.scanner" target="_blank" rel="noopener">Get it on Google Play →</a></div>
+      </article>
+      <article class="app" data-cat="Games">
+        <img src="assets/icons/wordswipe.png" alt="WordSwipe icon" width="64" height="64" loading="lazy">
+        <div class="app-body"><span class="tag">Games</span><h3>WordSwipe</h3><p>Boggle-style word game. Swipe across letters on 3×3, 4×4 or 5×5 boards, with offline dictionary and level progression.</p>
+        <a class="gp" href="https://play.google.com/store/apps/details?id=com.mspstore.wordswipe" target="_blank" rel="noopener">Get it on Google Play →</a></div>
+      </article>
+      <article class="app" data-cat="Productivity">
+        <img src="assets/icons/messenger.png" alt="MSP Messenger icon" width="64" height="64" loading="lazy">
+        <div class="app-body"><span class="tag">Productivity</span><h3>MSP Messenger</h3><p>SMS app that moves promotional messages into a Spam folder so your inbox stays clean. Everything stays on your device.</p>
+        <a class="gp" href="https://play.google.com/store/apps/details?id=com.mspstore.spamguard" target="_blank" rel="noopener">Get it on Google Play →</a></div>
+      </article>
+      <article class="app" data-cat="Health">
+        <img src="assets/icons/fit.svg" alt="Fit by MSP icon" width="64" height="64" loading="lazy">
+        <div class="app-body"><span class="tag">Health</span><h3>Fit by MSP</h3><p>Simple fitness companion.</p>
+        <a class="gp" href="https://play.google.com/store/apps/details?id=com.mspstore.fit" target="_blank" rel="noopener">Get it on Google Play →</a></div>
+      </article>
+</div></section>
+<section id="focus" style="margin-top:92px"><div class="section-head"><div class="kicker">Our focus</div><h2>Small tools. Useful moments.</h2><p>We build focused apps that make common tasks simpler and help people use their devices more intentionally.</p></div>
+<div class="grid">
+<div class="card"><div class="card-icon">◫</div><h3>Productivity launchers</h3><p>Minimal home-screen experiences that reduce clutter and encourage more intentional phone use.</p></div>
+<div class="card"><div class="card-icon">▤</div><h3>Document tools</h3><p>Practical utilities such as document scanning and PDF creation.</p></div>
+<div class="card"><div class="card-icon">◎</div><h3>Everyday utilities</h3><p>Tasbeeh counters, word games, fitness and other focused tools built around specific needs.</p></div>
+</div></section>
+<section class="about" id="about"><div class="about-panel"><div class="panel-mark">MSP.</div></div>
+<div class="about-copy"><div class="kicker">About MSP Store</div><h2>Technology should feel useful, not overwhelming.</h2>
+<p>We are an independent app publisher run by Salman Padder, focused primarily on Android. Our goal is to create straightforward, dependable experiences that solve everyday problems without adding unnecessary complexity.</p>
+<p>Good apps should be clear, approachable and easy to use.</p></div></section>
+<section class="contact" id="contact"><div><div class="kicker">We're here to help</div><h2>Questions or feedback?</h2><p>For app support, suggestions or general enquiries, send us an email.</p></div>
+<a class="button" href="mailto:support.mspstore@gmail.com">support.mspstore@gmail.com</a></section>
+</div></main>
+<footer><div class="wrap footer-inner"><span>© 2026 MSP Store / Salman Padder. All rights reserved.</span><a href="mailto:support.mspstore@gmail.com">Contact support</a></div></footer>
+<script>
+document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{
+ document.querySelectorAll('.filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+ document.querySelectorAll('.app').forEach(a=>a.hidden=b.dataset.f!=='All'&&a.dataset.cat!==b.dataset.f);
+});
+</script></body></html>
